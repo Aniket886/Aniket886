@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: Aniket886
           outputs: |
-            assets/github-snake.svg?palette=github-light&color_snake=%238b5cf6&color_dots=%23ebedf0,%239be9a8,%2340c463,%2330a14e,%23216139
-            assets/github-snake-dark.svg?palette=github-dark&color_snake=%23a855f7&color_dots=%23161b22,%230e4429,%2300651d,%2326a641,%2339d353
+            assets/github-snake.svg?palette=github-light&color_snake=%23030605&color_dots=%23ebedf0,%23d3f59a,%23a6e02e,%2374a81a,%233f6b00
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=%23f4f6f3&color_dots=%23161b22,%232c4210,%2357851a,%2386c223,%23b8ff35
 
       - name: Commit generated files to main
         run: |

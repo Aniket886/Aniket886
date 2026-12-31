@@ -126,13 +126,13 @@ def fmt_range(start, end):
 
 
 def generate_svg(total, cur_streak, cur_start, cur_end, lng_streak, lng_start, lng_end):
-    bg      = "#151515"
-    border  = "#555555"
-    fire    = "#FF9500"
+    bg      = "#030605"
+    border  = "#2a3d12"
+    fire    = "#b8ff35"
     num_col = "#FFFFFF"
     lbl_col = "#FFFFFF"
-    dt_col  = "#A8A8A8"
-    divider = "#8A8A8A"
+    dt_col  = "#929b96"
+    divider = "#2a3d12"
 
     today = date.today()
     if sys.platform != "win32":
@@ -158,17 +158,17 @@ def generate_svg(total, cur_streak, cur_start, cur_end, lng_streak, lng_start, l
   style="isolation:isolate" viewBox="0 0 495 195" width="495px" height="195px">
   <defs>
     <linearGradient id="flameOuter" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#FF9500"/>
-      <stop offset="0.55" stop-color="#FF5A00"/>
-      <stop offset="1" stop-color="#E01E00"/>
+      <stop offset="0" stop-color="#b8ff35"/>
+      <stop offset="0.55" stop-color="#7fc41a"/>
+      <stop offset="1" stop-color="#3f6b00"/>
     </linearGradient>
     <linearGradient id="flameMid" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#FFD54F"/>
-      <stop offset="1" stop-color="#FF9500"/>
+      <stop offset="0" stop-color="#dcff9a"/>
+      <stop offset="1" stop-color="#b8ff35"/>
     </linearGradient>
     <radialGradient id="flameGlow" cx="0.5" cy="0.6" r="0.5">
-      <stop offset="0" stop-color="#FF7A00" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#FF7A00" stop-opacity="0"/>
+      <stop offset="0" stop-color="#b8ff35" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#b8ff35" stop-opacity="0"/>
     </radialGradient>
     <style>
       .flicker {{ transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 1.6s ease-in-out infinite; }}
@@ -200,7 +200,7 @@ def generate_svg(total, cur_streak, cur_start, cur_end, lng_streak, lng_start, l
     <g transform="translate(0,-4) scale(1.1)">
       <path class="flicker" fill="url(#flameOuter)" d="{flame_outer}"/>
       <path class="flicker2" fill="url(#flameMid)" d="{flame_mid}"/>
-      <path fill="#FFF3C4" opacity="0.9" d="{flame_core}"/>
+      <path fill="#f4f6f3" opacity="0.9" d="{flame_core}"/>
     </g>
     <text y="18" text-anchor="middle" fill="{bg}"
       font-family="Segoe UI,Ubuntu,sans-serif" font-size="{num_size}" font-weight="800">{cur_streak}</text>
